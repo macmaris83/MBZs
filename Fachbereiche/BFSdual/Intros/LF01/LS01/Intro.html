@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LS 1.1 · Unternehmen erkunden, vergleichen und präsentieren | BFS dual</title>
+  <style>:root {
+  color-scheme: light;
+  font: 21px/1.38 "Liberation Sans", Arial, sans-serif;
+  color: #162e47;
+  background: #dceaf1;
+  --ink: #123b5a;
+  --blue: #009bd9;
+  --green: #afca0b;
+  --rule: #cedfea;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  position: relative;
+  margin: 0 auto;
+  max-width: 1500px;
+  padding: 36px 44px 32px;
+  background: #fff;
+  border-top: 12px solid var(--blue);
+}
+.title { padding: 0 0 20px; border-bottom: 2px solid var(--rule); }
+main::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  right: 0;
+  width: min(23%, 260px);
+  height: 12px;
+  background: var(--green);
+}
+.title p { margin: 0 0 8px; color: #07577e; font-size: .87rem; font-weight: 700; }
+h1, h2, h3, p, ol { margin: 0; overflow-wrap: break-word; }
+h1 { color: var(--ink); font-size: 2.32rem; line-height: 1.07; letter-spacing: -.025em; }
+h2 { color: var(--ink); font-size: 1.12rem; line-height: 1.2; margin-bottom: 8px; }
+.overview { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); margin: 17px 0; gap: 14px; }
+.overview section, .common, .example, .end { border-radius: 12px; padding: 14px 17px; }
+.situation { background: #edf7fb; }
+.goal { background: #f4f7e9; }
+.sequence { margin: 0 0 16px; }
+.sequence ol { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; padding: 0; list-style: none; counter-reset: phase; }
+.sequence li {
+  background: #f3f7fa;
+  border-radius: 8px;
+  counter-increment: phase;
+  font-size: .84rem;
+  font-weight: 700;
+  padding: 8px;
+}
+.sequence li::before {
+  content: counter(phase);
+  display: inline-grid;
+  place-content: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-right: .35rem;
+  border-radius: 50%;
+  background: #d8effb;
+  color: #024c78;
+}
+.sequence li:nth-child(3) { background: #e8f2c4; }
+.sequence li:nth-child(3)::before { background: #c6dd72; color: #233b0a; }
+.common { background: #eaf5fb; border-left: 5px solid var(--blue); }
+.example {
+  background: #f5f8fa;
+  display: grid;
+  grid-template-columns: 255px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 12px;
+  margin-top: 9px;
+  font-size: .89rem;
+}
+.example h2 { margin: 0; font-size: .91rem; }
+.example p + p { margin-top: 4px; color: #365166; }
+.learning { margin: 18px 0 14px; }
+.cards { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; }
+.package {
+  --accent: #095983;
+  --wash: #eaf6fc;
+  --edge: #add8eb;
+  display:grid;
+  grid-template-rows:auto auto 1fr auto;
+  row-gap: 8px;
+  min-width: 0;
+  border: 1px solid var(--edge);
+  padding: 14px;
+  border-radius: 12px;
+}
+.package:nth-child(2) { --accent: #415911; --wash: #eff5dc; --edge: #cbdba4; }
+.package:nth-child(3) { --accent: #784414; --wash: #fff2e3; --edge: #f1d2a9; }
+.package h3 {
+  display:grid;
+  grid-template-columns: 35px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  min-height: 2.5rem;
+  color: var(--accent);
+  font-size: 1.06rem;
+  line-height: 1.13;
+}
+.letter {
+  display:grid;
+  place-items:center;
+  height:35px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+}
+.approach, .task, .submission { font-size: .91rem; }
+.approach { font-weight: 700; }
+.submission { align-self: stretch; padding: 8px 10px; border-radius: 8px; background: var(--wash); color: var(--accent); }
+.submission strong { display: block; font-size: .79rem; margin-bottom: 2px; }
+.end { border: 1px solid var(--rule); font-size: .91rem; }
+.end h2 { font-size: .96rem; margin-bottom: 4px; }
+@media (max-width: 1150px) {
+  :root { font-size: 18px; }
+  main { padding-inline: 28px; }
+  .sequence ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 750px) {
+  :root { font-size: 17px; }
+  main { padding: 24px 17px; }
+  h1 { font-size: 1.9rem; }
+  .overview, .cards, .example { grid-template-columns: 1fr; gap: 9px; }
+  .sequence ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .package h3 { min-height: auto; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="title">
+    <p>BFS dual · Lernfeld 1 · LS 1.1</p>
+    <h1>Unternehmen erkunden, vergleichen und präsentieren</h1>
+  </header>
+  <div class="overview">
+    <section class="situation"><h2>Handlungssituation</h2><p>Jan Richter bereitet ein regionales Netzwerktreffen für Global Bike vor. Er braucht einen Vergleich regionaler Betriebe und ein aussagekräftiges Profil von Global Bike für mögliche Geschäftspartner.</p></section>
+    <section class="goal"><h2>Lernziel</h2><p>Betriebe recherchieren, ihre Betriebsart begründen und die wichtigsten Informationen für eine Kurzvorstellung auswählen.</p></section>
+  </div>
+  <section class="sequence" aria-labelledby="phases">
+    <h2 id="phases">So läuft die Lernsituation ab</h2>
+    <ol><li>Informieren</li><li>Planen</li><li>Entscheiden</li><li>Durchführen</li><li>Bewerten</li><li>Reflektieren</li></ol>
+  </section>
+  <section class="common"><h2>Gemeinsamer Auftrag</h2><p>Recherchieren Sie drei regionale Betriebe mit Schwerpunkt Industrie, Handel oder Dienstleistung und vergleichen Sie diese mit Global Bike. Nutzen Sie mindestens vier gemeinsame Kriterien, darunter Haupttätigkeit und Leistungsangebot. Begründen Sie die Betriebsart aller vier Betriebe, markieren Sie Mischformen oder Unsicherheiten und erläutern Sie mindestens eine Gemeinsamkeit und zwei Unterschiede (M1–M4).</p></section>
+  <section class="example"><h2>So kann ein Ausschnitt aussehen</h2><div><p>Betrieb → Haupttätigkeit → Betriebsart → Beleg aus der Quelle</p><p>Beispielzeile: Fahrradwerkstatt · repariert Fahrräder · Dienstleistung · Beleg: Reparaturangebot auf der Website</p></div></section>
+  <section class="learning" aria-labelledby="packages">
+    <h2 id="packages">Drei gleichwertige Lernpakete zur Auswahl</h2>
+    <div class="cards">
+    <article class="package">
+      <h3><span class="letter">A</span><span>Betriebsvergleich</span></h3>
+      <p class="approach">Sie arbeiten vor allem mit einer Tabelle.</p>
+      <p class="task">Stellen Sie vier Betriebe nach denselben Kriterien gegenüber. Tragen Sie die Betriebsarten mit Begründung ein. Werten Sie die Tabelle aus und erstellen Sie daraus das Profil von Global Bike.</p>
+      <div class="submission"><strong>Abgabe</strong><p>Vergleichstabelle mit Auswertung und Betriebssteckbrief</p></div>
+    </article>
+    <article class="package">
+      <h3><span class="letter">B</span><span>Unternehmensplakat</span></h3>
+      <p class="approach">Sie bereiten die Informationen visuell auf.</p>
+      <p class="task">Zeigen Sie auf dem Plakat, was Global Bike auszeichnet und wie es sich mit den regionalen Betrieben vergleichen lässt. Heben Sie die wichtigsten Informationen hervor. Nutzen Sie bei Bedarf eine Vergleichsübersicht als Ergänzung.</p>
+      <div class="submission"><strong>Abgabe</strong><p>Plakat mit Betriebsprofil, Vergleich und begründeter Empfehlung</p></div>
+    </article>
+    <article class="package">
+      <h3><span class="letter">C</span><span>Unternehmensgespräch</span></h3>
+      <p class="approach">Sie bereiten ein Gespräch mit Geschäftspartnern vor.</p>
+      <p class="task">Erstellen Sie Informationskarten mit dem Betriebsprofil und mindestens drei möglichen Fragen mit begründeten Antworten. Ergänzen Sie die Vergleichsübersicht. Üben Sie die Kurzvorstellung mit den Karten.</p>
+      <div class="submission"><strong>Abgabe</strong><p>Gesprächsleitfaden mit Profil, Fragen und Antworten sowie Vergleich</p></div>
+    </article>
+    </div>
+  </section>
+  <section class="end"><h2>Wahl und Abgabe</h2><p>Für alle Pakete: Wählen und begründen Sie zwei bis drei wichtige Informationen zu Global Bike. Halten Sie Quellen und Stichpunkte für die Kurzvorstellung fest (M5). Die Wahl erfolgt in Phase 3. Die Präsentation ist freiwillig.</p></section>
+</main>
+</body>
+</html>

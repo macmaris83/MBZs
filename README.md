@@ -2,6 +2,10 @@
 
 In der iPad-Fassung von „Sortimente gestalten und den Verkauf fördern“ kennzeichnen 📋 und ⚙️ die Lernsituationen. Der Abschnitt „Organisation“ trägt 📅. Die Aktivitäten zeigen Moodles eigene Symbole neben ihren Texttiteln. Die Kursübersicht enthält vorläufige Suchlinks für die Lernfelder 1 bis 5.
 
+## Intros für BFS dual
+
+Die [Übersicht der Lernsituationen](Fachbereiche/BFSdual/Intros/README.md) führt zu den Intro-Grafiken für Moodle und den bearbeitbaren HTML-Dateien.
+
 ## Wiederherstellen
 
 1. [AES-256-Archiv mit Peer-Checks herunterladen](LF06-Moodle-iPad-PeerCheck_AES256.zip?raw=true) und mit dem bereits bereitgestellten Kennwort entpacken. Geeignet ist etwa 7-Zip.
