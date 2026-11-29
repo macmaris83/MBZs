@@ -1,23 +1,15 @@
-# Moodle-Kurssicherungen für BFS dual
+# Aktuelle Moodle-Kurssicherungen für BFS dual
 
-| Lernfeld | Download |
-| --- | --- |
-| **LF 1** | [LF01-BFSdual.mbz](https://github.com/macmaris83/MBZs/raw/refs/heads/moodle-kurssicherungen-lf01-lf02-lf03-lf06-buero/Kurssicherungen/LF01-BFSdual.mbz) |
-| **LF 2** | [LF02-BFSdual.mbz](https://github.com/macmaris83/MBZs/raw/refs/heads/moodle-kurssicherungen-lf01-lf02-lf03-lf06-buero/Kurssicherungen/LF02-BFSdual.mbz) |
-| **LF 3** | [LF03-BFSdual.mbz](LF03-BFSdual.mbz?raw=true) |
-| **LF 6 Büro** | [LF06-Buero.mbz](LF06-Buero.mbz?raw=true) |
+Alle fünf Kurse stehen als einzelne MBZ-Datei bereit. Die Lernpakete entsprechen dem [GitHub-Stand caecef0](https://github.com/macmaris83/Lernsituationen/commit/caecef0d48dd148aaf63cae75f2eb17fd1992d4e). Die beiden Büro-Fälle „Termine“ und „Post“ verwenden die verfügbaren GitHub-Materialien. Die Lernpfadübungen stammen aus dem [Stand 9789b66](https://github.com/macmaris83/Lernpfad-bungen/commit/9789b66bf067025a0dc15e1d4e427a9c2f8c24f7).
 
-## Alternative für LF 1 und LF 2
+| Kurs | Download | Lernsituationen |
+| --- | --- | ---: |
+| LF 1 | [LF01-BFSdual.mbz](https://github.com/macmaris83/MBZs/raw/refs/heads/moodle-kurssicherungen-lf01-lf02-lf03-lf06-buero/Kurssicherungen/LF01-BFSdual.mbz) | 3 |
+| LF 2 | [LF02-BFSdual.mbz](https://github.com/macmaris83/MBZs/raw/refs/heads/moodle-kurssicherungen-lf01-lf02-lf03-lf06-buero/Kurssicherungen/LF02-BFSdual.mbz) | 8 |
+| LF 3 | [LF03-BFSdual.mbz](https://github.com/macmaris83/MBZs/raw/refs/heads/moodle-kurssicherungen-lf01-lf02-lf03-lf06-buero/Kurssicherungen/LF03-BFSdual.mbz) | 3 |
+| LF 6 Büro | [LF06-Buero.mbz](https://github.com/macmaris83/MBZs/raw/refs/heads/moodle-kurssicherungen-lf01-lf02-lf03-lf06-buero/Kurssicherungen/LF06-Buero.mbz) | 3 |
+| LF 6 Handel | [LF06-Handel.mbz](https://github.com/macmaris83/MBZs/raw/refs/heads/moodle-kurssicherungen-lf01-lf02-lf03-lf06-buero/Kurssicherungen/LF06-Handel.mbz) | 8 |
 
-| Lernfeld | ZIP-Teile |
-| --- | --- |
-| **LF 1** | [ZIP-Teil 1](LF01-BFSdual.part01.zip?raw=true) · [ZIP-Teil 2](LF01-BFSdual.part02.zip?raw=true) |
-| **LF 2** | [ZIP-Teil 1](LF02-BFSdual.part01.zip?raw=true) · [ZIP-Teil 2](LF02-BFSdual.part02.zip?raw=true) · [ZIP-Teil 3](LF02-BFSdual.part03.zip?raw=true) |
+In Moodle 5.1 über **Kurs wiederherstellen** importieren. Die Zielinstallation benötigt Tiles, Organizer und Publication. Intros, Outros und Lehrmaterialien sind zunächst ausgeblendet. Klassenarbeitsvorlagen sind leer. Separate Original-Wissens-Checks fehlen weiterhin. Die vollständige Originalfassung der Büro-Lernsituation „Termine“ liegt noch nicht vor.
 
-1. Lade alle ZIP-Teile des gewünschten Lernfelds und [MBZ-zusammenfuegen.html](MBZ-zusammenfuegen.html?raw=true) herunter.
-2. Öffne die gespeicherte HTML-Datei im Browser. Wähle die ZIP-Teile aus und klicke auf **Zusammensetzen und prüfen**.
-3. Speichere die geprüfte MBZ-Datei.
-
-Importiere die MBZ in Moodle 5.1 über **Kurs wiederherstellen**. Die Zielinstallation benötigt Tiles, Organizer und Publication. Alle vier Kurse wurden mit diesen Plugins in Moodle 5.1.9+ probeweise wiederhergestellt.
-
-[Kursinhalte, Quellen und offene Originalmaterialien](Kursdetails.md) · [SHA-256-Prüfsummen](SHA256SUMS)
+[SHA-256-Prüfsummen](SHA256SUMS)
